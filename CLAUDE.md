@@ -10,7 +10,7 @@ lives in `TuuliTG/MealFriends`; its `AGENTS.md` rules (branches, Conventional Co
 - **A new version gets a new effective date** at the top of the changed page. A change that matters to users (new
   data, a new service that handles data, new rules) is announced in the app before it takes effect; say in the PR
   whether that's needed.
-- Never rename or move `index.html`, `privacy.html` or `terms.html`, and keep any `google*.html` verification file:
+- Never rename or move `index.html`, `privacy.html`, `terms.html` or `delete-account.html`, and keep any `google*.html` verification file:
   the addresses are in Google's and the stores' settings and in the app.
 - Plain, short sentences a non-lawyer understands. English only for now; translations go in their own files.
 - Plain HTML and `style.css` only: no scripts, trackers, analytics, web fonts or third-party embeds. Colours are
